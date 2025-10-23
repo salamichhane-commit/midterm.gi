@@ -1,0 +1,19 @@
+{
+  "name": "midterm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "sass-build": "sass  scss:css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/salamichhane-commit"
+  },
+  "author": "saugat lamichhane",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.93.2"
+  }
+}

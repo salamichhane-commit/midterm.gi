@@ -1,5 +1,42 @@
-$primary:blue;
-body
-{
-    background-color: $primary;
+body {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.light-gray-header {
+  background-color: #6c757d;
+  color: white;
+  padding: 10px 0;
+}
+
+footer {
+  background-color: #6c757d;
+  color: white;
+  padding: 10px 0;
+}
+
+.output-screen {
+  background-color: #f1f1f1;
+  border-radius: 6px;
+  min-height: 40px;
+}
+
+/* Dark Mode Styles */
+[data-bs-theme="dark"] body {
+  background-color: #212529;
+  color: #ffffff;
+}
+
+[data-bs-theme="dark"] .output-screen {
+  background-color: #333333;
+  color: #ffffff;
+}
+
+a {
+  color: #ff7043;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+a:hover {
+  text-decoration: underline;
 }

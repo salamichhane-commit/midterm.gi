@@ -1,19 +1,31 @@
 
 function calculateFactorial() {
-  const input = document.getElementById("factorialInput").value;
-  let factorial = 1;
+  const input = document.getElementById("userInput").value;
+  const outputDiv = document.getElementById("output");
 
-  for (let i = 1; i <= input; i++) {
-    factorial *= i;
+  if (input === "" || input < 0) {
+    outputDiv.textContent = "Please enter a valid non-negative number.";
+    return;
   }
 
-  const output = document.getElementById("output");
-  output.innerHTML = `${input}! = ${factorial}`;
+  let result = 1;
+  for (let i = 1; i <= input; i++) {
+    result *= i;
+  }
+
+  outputDiv.textContent = `${input}! = ${result}`;
 }
 
-document.querySelectorAll("[data-bs-theme-value]").forEach(button => {
-  button.addEventListener("click", function() {
-    const theme = this.getAttribute("data-bs-theme-value");
-    document.body.setAttribute("data-bs-theme", theme);
-  });
-});
+function setDarkMode() {
+  document.body.classList.remove("bg-light");
+  document.body.classList.add("bg-dark", "text-light");
+  document.querySelector("footer").style.backgroundColor = "#6c757d";
+  document.querySelector("header").style.backgroundColor = "#6c757d";
+}
+
+function setLightMode() {
+  document.body.classList.remove("bg-dark", "text-light");
+  document.body.classList.add("bg-light");
+  document.querySelector("footer").style.backgroundColor = "#f8f9fa";
+  document.querySelector("header").style.backgroundColor = "#f8f9fa";
+}
